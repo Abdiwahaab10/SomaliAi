@@ -1,0 +1,5 @@
+{
+  "name": "SomaliAI Gen - Pro Image Studio",
+  "description": "A professional AI Image Generator web application featuring text-to-image generation, gallery management, and analytics. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
